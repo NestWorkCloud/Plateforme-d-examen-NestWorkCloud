@@ -1,0 +1,7 @@
+<?php
+
+    // Déconnection
+    logoutUser();
+    exit();
+
+?>
